@@ -19,10 +19,17 @@ Thumbs.db
 *.log
 npm-debug.log*
 
+# Blog (personal notes)
+blog/
+
 # Environment
 .env
 .env.local
 .env.*.local
+
+# API Keys (DO NOT COMMIT)
+.apikey
+*.apikey
 
 # Debug
 *.tsbuildinfo
