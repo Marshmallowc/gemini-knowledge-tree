@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)",
+      "Bash(npm view:*)",
+      "Bash(npm run:*)",
+      "Bash(node -e ':*)",
+      "Bash(ls -la build/chrome-mv3-prod/*.js)",
+      "Bash(kill %1)",
+      "Bash(ls build/chrome-mv3-prod/*.js)"
+    ]
+  }
+}

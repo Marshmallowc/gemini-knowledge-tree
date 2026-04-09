@@ -1,0 +1,34 @@
+{
+  "name": "gemini-knowledge-tree",
+  "displayName": "Gemini Knowledge Tree",
+  "version": "0.1.0",
+  "description": "Extract AI conversations into structured knowledge trees",
+  "author": "",
+  "scripts": {
+    "dev": "plasmo dev",
+    "build": "plasmo build"
+  },
+  "dependencies": {
+    "plasmo": "^0.90.5",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.0.280",
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.0"
+  },
+  "manifest": {
+    "host_permissions": [
+      "https://*.google.com/*",
+      "https://gemini.google.com/*",
+      "https://adilia.dpdns.org/*"
+    ],
+    "permissions": [
+      "activeTab",
+      "storage",
+      "nativeMessaging",
+      "scripting"
+    ]
+  }
+}
